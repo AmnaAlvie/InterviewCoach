@@ -14,10 +14,23 @@ The app is designed to help job seekers practice real interview scenarios in one
 
 
 
-![Home screen](docs/images/img.png)
-![Practice mode](docs/images/img1.png)
-![Resume upload](docs/images/img3.png)
-![Interview feedback](docs/images/img2.png)
+## Screenshots
+
+### Home Screen
+
+<img src="docs/images/img.png" alt="Home screen" width="300" />
+
+### Practice Mode
+
+<img src="docs/images/img1.png" alt="Practice mode" width="300" />
+
+### Resume Upload
+
+<img src="docs/images/img3.png" alt="Resume upload" width="300" />
+
+### Interview Feedback
+
+<img src="docs/images/img2.png" alt="Interview feedback" width="300" />
 
 ## Project Structure
 
