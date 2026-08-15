@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1758219055685",
+    "userId": "guest",
+    "category": "test",
+    "title": "test Interview",
+    "subtitle": "undefined...",
+    "createdAt": "2025-09-18T18:10:55.685Z",
+    "questions": [],
+    "totalQuestions": 0,
+    "avgScore": null
+  },
+  {
+    "id": "1758300709512",
+    "userId": "guest",
+    "category": "General",
+    "title": "General Interview",
+    "subtitle": "Why are you interested in this position and our co...",
+    "createdAt": "2025-09-19T16:51:49.512Z",
+    "questions": [
+      {
+        "questionId": 31,
+        "question": "Why are you interested in this position and our company?",
+        "category": "General",
+        "answer": "Well, I'm looking for a new job because my current one is getting boring and I heard this company pays well. I've always been interested in technology and I think this position would be a good fit for me because I'm good with computers.\n\nI did some research on your company and saw that you guys are doing some cool stuff with AI and machine learning. That sounds really interesting to me because I've always wanted to learn more about that field. Plus, the job description mentioned remote work options which would be perfect for me since I don't like commuting.",
+        "feedback": {
+          "overallScore": 5,
+          "strengths": [
+            "Mentioned interest in AI/ML and company research",
+            "Acknowledged remote work preference aligns with job description"
+          ],
+          "improvements": [
+            "Reason for leaving current role is weak and unprofessional",
+            "Focus needs to shift from personal needs to company needs and how skills align",
+            "Lack of specific examples demonstrating skills and experience"
+          ],
+          "actionableTips": [
+            "Frame leaving current role positively, focusing on growth and seeking new challenges.  Avoid mentioning boredom.",
+            "Connect your skills and experience directly to the job requirements and company's needs and values. Provide concrete examples using the STAR method.",
+            "Quantify your accomplishments whenever possible to highlight your impact."
+          ],
+          "exampleResponse": " \"I'm seeking a new role where I can contribute my expertise in [specific skill] to a company making a significant impact in [industry]. I've been consistently impressed by [Company Name]'s innovative work in [specific project or initiative] and believe my experience in [relevant area] aligns perfectly with the requirements of this position. For example, in my previous role at [previous company], I [STAR method example demonstrating a relevant skill and quantifiable achievement].  The opportunity to work on [specific project or aspect of the role] within a company committed to [company value] is particularly exciting to me, and the remote work option is a significant benefit that allows for better work-life balance and increased productivity.\"",
+          "coachMessage": "This is a good start!  Focusing on what you can *bring* to the company, rather than what you're looking to *get*, will significantly strengthen your response. Let's work on building a narrative that showcases your skills and aligns them with the company's goals. We can practice using the STAR method to build more compelling examples.",
+          "rawResponse": "```json\n{\n  \"overallScore\": 5,\n  \"strengths\": [\"Mentioned interest in AI/ML and company research\", \"Acknowledged remote work preference aligns with job description\"],\n  \"improvements\": [\"Reason for leaving current role is weak and unprofessional\", \"Focus needs to shift from personal needs to company needs and how skills align\", \"Lack of specific examples demonstrating skills and experience\"],\n  \"actionableTips\": [\"Frame leaving current role positively, focusing on growth and seeking new challenges.  Avoid mentioning boredom.\", \"Connect your skills and experience directly to the job requirements and company's needs and values. Provide concrete examples using the STAR method.\", \"Quantify your accomplishments whenever possible to highlight your impact.\"],\n  \"exampleResponse\": \" \\\"I'm seeking a new role where I can contribute my expertise in [specific skill] to a company making a significant impact in [industry]. I've been consistently impressed by [Company Name]'s innovative work in [specific project or initiative] and believe my experience in [relevant area] aligns perfectly with the requirements of this position. For example, in my previous role at [previous company], I [STAR method example demonstrating a relevant skill and quantifiable achievement].  The opportunity to work on [specific project or aspect of the role] within a company committed to [company value] is particularly exciting to me, and the remote work option is a significant benefit that allows for better work-life balance and increased productivity.\\\"\",\n  \"coachMessage\": \"This is a good start!  Focusing on what you can *bring* to the company, rather than what you're looking to *get*, will significantly strengthen your response. Let's work on building a narrative that showcases your skills and aligns them with the company's goals. We can practice using the STAR method to build more compelling examples.\"\n}\n```\n"
+        },
+        "timestamp": "2025-09-19T16:51:18.576Z"
+      }
+    ],
+    "totalQuestions": 1,
+    "avgScore": 5
+  }
+]

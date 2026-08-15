@@ -1,50 +1,108 @@
-# Welcome to your Expo app 👋
+# Interview Coach
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Interview Coach is a full-stack interview practice app with a React Native frontend, a Node.js API, and a lightweight Python transcription service. It helps users practice responses, upload resumes, generate interview questions, and review feedback from AI-powered coaching.
 
-## Get started
+The app is designed to help job seekers practice real interview scenarios in one place. Users can upload a resume, generate personalized questions, record or transcribe answers, and review AI feedback to improve over time.
 
-1. Install dependencies
+## What’s Included
 
-   ```bash
-   npm install
-   ```
+- Expo React Native app for mobile and web
+- Express API for authentication, interview analysis, history, and resume handling
+- Flask transcription service for audio-to-text support
+- AI feedback and question generation powered by Gemini in the backend
 
-2. Start the app
 
-   ```bash
-   npx expo start
-   ```
 
-In the output, you'll find options to open the app in a
+Replace these placeholder paths with your real screenshots:
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```md
+![Home screen](docs/images/img.png)
+![Practice mode](docs/images/img1.png)
+![Resume upload](docs/images/img3.png)
+![Interview feedback](docs/images/img2.png)
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
 
-## Learn more
+## Project Structure
 
-To learn more about developing your project with Expo, look at the following resources:
+```
+interview-coach/
+├── docs/
+│   └── images/       # Put README screenshots here
+├── frontend/          # Expo app
+├── backend/           # Node.js API server
+├── whisper-service/   # Python transcription service
+└── README.md
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Requirements
 
-## Join the community
+- Node.js 18+ recommended
+- npm
+- Python 3.10+ for the whisper service
+- MongoDB connection for the backend
+- A valid API key for the AI features used by the backend
 
-Join our community of developers creating universal apps.
+## Setup
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### 1. Backend
+
+From the project root:
+
+```powershell
+cd backend
+npm install
+copy .env.example .env
+npm run dev
+```
+
+The backend runs on `http://localhost:3000` by default.
+
+### 2. Frontend
+
+In a new terminal:
+
+```powershell
+cd frontend
+npm install
+npm start
+```
+
+Useful Expo commands:
+
+- `npm run android`
+- `npm run ios`
+- `npm run web`
+
+### 3. Whisper Service
+
+In another terminal:
+
+```powershell
+cd whisper-service
+python -m pip install -r requirements.txt
+python app.py
+```
+
+The transcription service runs on `http://localhost:5000`.
+
+## Environment Variables
+
+The backend reads the following environment variables:
+
+- `MONGODB_URI` - MongoDB connection string
+- `JWT_SECRET` - Secret used for auth tokens
+- `JWT_EXPIRES_IN` - Token lifetime, defaults to `7d`
+- `OPENAI_API_KEY` - Used for transcription-related routes and API checks
+- `GEMINI_API_KEY` - Used by the interview coaching AI service
+- `PORT` - Backend port, defaults to `3000`
+
+If a variable is missing, the backend falls back to a local default where possible.
+
+
+
+
+
+## License
+
+ISC
