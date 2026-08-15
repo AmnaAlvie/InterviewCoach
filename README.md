@@ -13,15 +13,11 @@ The app is designed to help job seekers practice real interview scenarios in one
 
 
 
-Replace these placeholder paths with your real screenshots:
 
-```md
 ![Home screen](docs/images/img.png)
 ![Practice mode](docs/images/img1.png)
 ![Resume upload](docs/images/img3.png)
 ![Interview feedback](docs/images/img2.png)
-```
-
 
 ## Project Structure
 
